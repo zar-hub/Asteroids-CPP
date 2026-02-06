@@ -1,0 +1,114 @@
+# depslib dependency file v1.0
+1539815778 source:e:\asteroids\asteroids.cpp
+	<graphics.h>
+	"asteroids.h"
+	<dos.h>
+	<math.h>
+	<stdio.h>
+	<time.h>
+	<mmsystem.h>
+
+1539858096 e:\asteroids\asteroids.h
+
+1539798562 source:e:\asteroids\asteroids_functions.cpp
+	<graphics.h>
+	"asteroids.h"
+	<dos.h>
+	<math.h>
+	<stdio.h>
+	<time.h>
+
+1540063262 source:g:\asteroids\asteroids.cpp
+	<graphics.h>
+	"asteroids.h"
+	<dos.h>
+	<math.h>
+	<stdio.h>
+	<time.h>
+	"libzplay.h"
+
+1540152418 g:\asteroids\asteroids.h
+
+1539819378 source:d:\asteroids\asteroids.cpp
+	<graphics.h>
+	"asteroids.h"
+	<dos.h>
+	<math.h>
+	<stdio.h>
+	<time.h>
+	<mmsystem.h>
+
+1539861696 d:\asteroids\asteroids.h
+
+1273074094 g:\asteroids\libzplay.h
+
+1539956694 source:l:\asteroids\asteroids.cpp
+	<graphics.h>
+	"asteroids.h"
+	<dos.h>
+	<math.h>
+	<stdio.h>
+	<time.h>
+	<mmsystem.h>
+	"libzplay.h"
+
+1539884530 l:\asteroids\asteroids.h
+
+1273074094 l:\asteroids\libzplay.h
+
+1540152302 source:g:\asteroids\asteroidsmultithreading.cpp
+	<graphics.h>
+	<iostream>
+	<cstdlib>
+	<pthread.h>
+	"asteroids.h"
+	<dos.h>
+	<math.h>
+	<stdio.h>
+	<time.h>
+	"libzplay.h"
+
+1540074970 source:g:\asteroids\asteroidsmultithreadingv2.cpp
+	<graphics.h>
+	<iostream>
+	<cstdlib>
+	<pthread.h>
+	"asteroids.h"
+	<dos.h>
+	<math.h>
+	<stdio.h>
+	<time.h>
+	"libzplay.h"
+
+1542416946 source:f:\asteroids\asteroidsmultithreading.cpp
+	<graphics.h>
+	<iostream>
+	<cstdlib>
+	<pthread.h>
+	"asteroids.h"
+	<dos.h>
+	<math.h>
+	<stdio.h>
+	<time.h>
+	"libzplay.h"
+
+1542414926 f:\asteroids\asteroids.h
+
+1273074094 f:\asteroids\libzplay.h
+
+1542417356 source:m:\asteroids\asteroidsmultithreading.cpp
+	<graphics.h>
+	<iostream>
+	<cstdlib>
+	<pthread.h>
+	"asteroids.h"
+	<dos.h>
+	<math.h>
+	<stdio.h>
+	<time.h>
+	"libzplay.h"
+
+1542414926 m:\asteroids\asteroids.h
+
+1273074094 m:\asteroids\libzplay.h
+
